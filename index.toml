@@ -70,11 +70,6 @@ hash = "cf702349b89066726963844ff123a21f7a56c7201dde09cdcffa84da62d41e0d"
 metafile = true
 
 [[files]]
-file = "mods/create-blueprinted.pw.toml"
-hash = "ad2fe6551abf65b3563ea395bc98966adbf888dee26c21cde38e0e23d01aef1f"
-metafile = true
-
-[[files]]
 file = "mods/create-factory-controller.pw.toml"
 hash = "bc6de1b1f07e10a37ab9f2e207c79ffff2b01c06ff54084f1e9b6787f9bb29a9"
 metafile = true
