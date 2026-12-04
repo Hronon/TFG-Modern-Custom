@@ -1,0 +1,13 @@
+name = "Create: Blueprinted"
+filename = "create_blueprinted-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c788308e63bdf68bed4715f1bb7979ae8431ae22"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8289176
+project-id = 1487864
