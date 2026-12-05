@@ -85,6 +85,11 @@ hash = "b629e1961449382a5240354a78dd6c4167d65c4da01f1cb0ac3360a96ce3d429"
 metafile = true
 
 [[files]]
+file = "mods/easyforge-for-terrafirmacraft.pw.toml"
+hash = "4fc88dd802f6bb9e6f807cc813d7f400d2594409ef0792c4854775d12a7de793"
+metafile = true
+
+[[files]]
 file = "mods/emi-qol-tweaks.pw.toml"
 hash = "35a72ab477ce1efc961d7651a3fa77c8cd5277697c830508a12df4491c55ef59"
 metafile = true
@@ -97,6 +102,11 @@ metafile = true
 [[files]]
 file = "mods/favorite-items.pw.toml"
 hash = "73a0cf7ace4c959a10d421a0be354555bbb4264361f3eba3c535aa1d53872a90"
+metafile = true
+
+[[files]]
+file = "mods/free-cam.pw.toml"
+hash = "0719d519c397abbee2665db941229e0488416650322f9e7d5c388db97b8cf7b1"
 metafile = true
 
 [[files]]

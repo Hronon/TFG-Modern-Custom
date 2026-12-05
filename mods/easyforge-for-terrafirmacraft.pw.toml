@@ -1,0 +1,13 @@
+name = "Easyforge for TerraFirmaCraft"
+filename = "tfc-autoforge-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d1b13e9b3932d08e5d5b4fe88058f8cbc08f84c9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8240243
+project-id = 1572556
