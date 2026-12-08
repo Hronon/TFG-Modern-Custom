@@ -65,6 +65,11 @@ file = "kubejs/server_scripts/tfg_customization/tags.js"
 hash = "f443fa63223dd012f1d9419ff809400eb21282a22a7cae4894237c40d9373cfb"
 
 [[files]]
+file = "mods/axiom.pw.toml"
+hash = "d9aa616577e4fd6824092d7454bdecde6123d607e84156366ca92472a28f35a0"
+metafile = true
+
+[[files]]
 file = "mods/betterf3.pw.toml"
 hash = "cf702349b89066726963844ff123a21f7a56c7201dde09cdcffa84da62d41e0d"
 metafile = true
@@ -102,6 +107,11 @@ metafile = true
 [[files]]
 file = "mods/favorite-items.pw.toml"
 hash = "73a0cf7ace4c959a10d421a0be354555bbb4264361f3eba3c535aa1d53872a90"
+metafile = true
+
+[[files]]
+file = "mods/forgified-fabric-api.pw.toml"
+hash = "b5dfc1ed07de5e850c30f4277412ee8e85e9d21c17f168bd8adf2bfa95ae664c"
 metafile = true
 
 [[files]]
@@ -172,6 +182,11 @@ metafile = true
 [[files]]
 file = "mods/shutters.pw.toml"
 hash = "ccbec556db4c01c9bfa4c099896e540a1a9b3d4f67faea340e1af60835b8f1ef"
+metafile = true
+
+[[files]]
+file = "mods/sinytra-connector.pw.toml"
+hash = "64cf14d53ff31c4f85919a7ccef310a6ba26474b872ddaccabb7a65e6fa29e8a"
 metafile = true
 
 [[files]]
