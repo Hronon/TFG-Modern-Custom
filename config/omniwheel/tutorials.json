@@ -30,6 +30,30 @@
       "managerCompleted": false,
       "radialStep": 0,
       "managerStep": 0
+    },
+    "sp:/home/hronon/.var/app/org.prismlauncher.prismlauncher/data/prismlauncher/instances/terrafirmagreg-modern/minecraft/saves/new world": {
+      "radialCompleted": true,
+      "managerCompleted": false,
+      "radialStep": 0,
+      "managerStep": 0
+    },
+    "sp:/home/hronon/.var/app/org.prismlauncher.prismlauncher/data/prismlauncher/instances/terrafirmagreg-modern/minecraft/saves/new world (1)": {
+      "radialCompleted": true,
+      "managerCompleted": false,
+      "radialStep": 0,
+      "managerStep": 0
+    },
+    "sp:/home/hronon/.var/app/org.prismlauncher.prismlauncher/data/prismlauncher/instances/terrafirmagreg-modern/minecraft/saves/copy mp": {
+      "radialCompleted": true,
+      "managerCompleted": true,
+      "radialStep": 0,
+      "managerStep": 0
+    },
+    "mp:9883b19b-1d42-4251-a063-3216344a91d7:192.168.1.6": {
+      "radialCompleted": true,
+      "managerCompleted": false,
+      "radialStep": 0,
+      "managerStep": 0
     }
   },
   "radialCompleted": false,

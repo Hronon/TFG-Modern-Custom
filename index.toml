@@ -13,10 +13,6 @@ file = "config/hoarfrost-client.toml"
 hash = "3f1cb826beda513a77896a9448a841e3834486e3ee0358a9b7f5e392924d3852"
 
 [[files]]
-file = "config/livinghorizons.json"
-hash = "2b38b3ada43f35b96e1e4cdafa282391d5aab76a259b24048b1c9862f73db190"
-
-[[files]]
 file = "config/livingwind-client.toml"
 hash = "adbe6ab7224bf5fa76240a438b6676885c8ae315a39404165852cb2d8694d8a2"
 
@@ -26,11 +22,11 @@ hash = "d760d753f4d22d215f921883db143ac39546e08b54c1f788ce6439377bdf3acd"
 
 [[files]]
 file = "config/omniwheel/profiles.json"
-hash = "24867b9bc7a4906bf58de46b3680886c7bc8cbd6fdd6513bd5cd330af94e9905"
+hash = "c05c649a8bb411248f0171fa0e2b9d59007134e11447176341baa24ea184544f"
 
 [[files]]
 file = "config/omniwheel/tutorials.json"
-hash = "7e87a0e3d023b1aec2f2fea55e018ad38fa2b8e0534bc0ccbc7a5f826f71b2c6"
+hash = "4127751b3cbf99526bcc86f437719a7ef6b58652641422f566ff6e59aa5f88cd"
 
 [[files]]
 file = "config/petrichor-client.toml"

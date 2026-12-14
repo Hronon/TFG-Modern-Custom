@@ -8,6 +8,288 @@
       "rootWheelId": "vanilla_main",
       "wheels": [
         {
+          "id": "communication",
+          "title": "omniwheel.default.wheel.communication",
+          "description": "",
+          "segmentCount": 8,
+          "active": true,
+          "entries": [
+            {
+              "id": "open_chat",
+              "label": "omniwheel.default.entry.open_chat",
+              "description": "omniwheel.default.entry.open_chat.description",
+              "icon": "minecraft:paper",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "function",
+                "value": "open_chat",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "share_position",
+              "label": "omniwheel.default.entry.share_position",
+              "description": "omniwheel.default.entry.share_position.description",
+              "icon": "minecraft:compass",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "chat",
+                "value": "omniwheel.default.text.share_position",
+                "requireConfirmation": false,
+                "preset": true
+              }
+            },
+            {
+              "id": "share_block",
+              "label": "omniwheel.default.entry.share_block",
+              "description": "omniwheel.default.entry.share_block.description",
+              "icon": "minecraft:stone",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "chat",
+                "value": "omniwheel.default.text.share_block",
+                "requireConfirmation": false,
+                "preset": true
+              }
+            },
+            {
+              "id": "share_item",
+              "label": "omniwheel.default.entry.share_item",
+              "description": "omniwheel.default.entry.share_item.description",
+              "icon": "minecraft:item_frame",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "chat",
+                "value": "omniwheel.default.text.share_item",
+                "requireConfirmation": false,
+                "preset": true
+              }
+            },
+            {
+              "id": "need_help",
+              "label": "omniwheel.default.entry.need_help",
+              "description": "omniwheel.default.entry.need_help.description",
+              "icon": "minecraft:bell",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "chat",
+                "value": "omniwheel.default.text.need_help",
+                "requireConfirmation": false,
+                "preset": true
+              }
+            },
+            {
+              "id": "thanks",
+              "label": "omniwheel.default.entry.thanks",
+              "description": "omniwheel.default.entry.thanks.description",
+              "icon": "minecraft:sunflower",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "chat",
+                "value": "omniwheel.default.text.thanks",
+                "requireConfirmation": false,
+                "preset": true
+              }
+            },
+            {
+              "id": "whisper",
+              "label": "omniwheel.default.entry.whisper",
+              "description": "omniwheel.default.entry.whisper.description",
+              "icon": "minecraft:name_tag",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "command",
+                "value": "/tell",
+                "requireConfirmation": false,
+                "preset": true
+              }
+            },
+            {
+              "id": "command_help",
+              "label": "omniwheel.default.entry.command_help",
+              "description": "omniwheel.default.entry.command_help.description",
+              "icon": "minecraft:book",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "command",
+                "value": "/help",
+                "requireConfirmation": false,
+                "preset": true
+              }
+            }
+          ],
+          "radialOrder": [
+            "open_chat",
+            "share_position",
+            "share_block",
+            "share_item",
+            "need_help",
+            "thanks",
+            "whisper",
+            "command_help"
+          ]
+        },
+        {
+          "id": "vanilla_main",
+          "title": "omniwheel.default.wheel.main",
+          "description": "",
+          "segmentCount": 5,
+          "active": true,
+          "entries": [
+            {
+              "id": "entry_1",
+              "label": "Jade",
+              "description": "",
+              "icon": "minecraft:spyglass",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.jade.show_overlay",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "entry_2",
+              "label": "OmniWheel",
+              "description": "",
+              "icon": "create:clipboard",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.omniwheel.open_manager",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "entry_3",
+              "label": "Calculator",
+              "description": "",
+              "icon": "gtceuterminal:dismantler",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.gtcalcboard.open_board",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "entry_4",
+              "label": "Placement",
+              "description": "",
+              "icon": "minecraft:bamboo_mosaic_stairs",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.additionalplacements.placement_toggle",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "entry_5",
+              "label": "Voice Chat",
+              "description": "",
+              "icon": "particle:create:wifi",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.voice_chat",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ],
+          "radialOrder": [
+            "entry_1",
+            "entry_2",
+            "entry_5",
+            "entry_3",
+            "entry_4"
+          ]
+        },
+        {
           "id": "view",
           "title": "omniwheel.default.wheel.view",
           "description": "",
@@ -481,177 +763,6 @@
           ]
         },
         {
-          "id": "communication",
-          "title": "omniwheel.default.wheel.communication",
-          "description": "",
-          "segmentCount": 8,
-          "active": true,
-          "entries": [
-            {
-              "id": "open_chat",
-              "label": "omniwheel.default.entry.open_chat",
-              "description": "omniwheel.default.entry.open_chat.description",
-              "icon": "minecraft:paper",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "function",
-                "value": "open_chat",
-                "requireConfirmation": false,
-                "preset": false
-              }
-            },
-            {
-              "id": "share_position",
-              "label": "omniwheel.default.entry.share_position",
-              "description": "omniwheel.default.entry.share_position.description",
-              "icon": "minecraft:compass",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "chat",
-                "value": "omniwheel.default.text.share_position",
-                "requireConfirmation": false,
-                "preset": true
-              }
-            },
-            {
-              "id": "share_block",
-              "label": "omniwheel.default.entry.share_block",
-              "description": "omniwheel.default.entry.share_block.description",
-              "icon": "minecraft:stone",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "chat",
-                "value": "omniwheel.default.text.share_block",
-                "requireConfirmation": false,
-                "preset": true
-              }
-            },
-            {
-              "id": "share_item",
-              "label": "omniwheel.default.entry.share_item",
-              "description": "omniwheel.default.entry.share_item.description",
-              "icon": "minecraft:item_frame",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "chat",
-                "value": "omniwheel.default.text.share_item",
-                "requireConfirmation": false,
-                "preset": true
-              }
-            },
-            {
-              "id": "need_help",
-              "label": "omniwheel.default.entry.need_help",
-              "description": "omniwheel.default.entry.need_help.description",
-              "icon": "minecraft:bell",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "chat",
-                "value": "omniwheel.default.text.need_help",
-                "requireConfirmation": false,
-                "preset": true
-              }
-            },
-            {
-              "id": "thanks",
-              "label": "omniwheel.default.entry.thanks",
-              "description": "omniwheel.default.entry.thanks.description",
-              "icon": "minecraft:sunflower",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "chat",
-                "value": "omniwheel.default.text.thanks",
-                "requireConfirmation": false,
-                "preset": true
-              }
-            },
-            {
-              "id": "whisper",
-              "label": "omniwheel.default.entry.whisper",
-              "description": "omniwheel.default.entry.whisper.description",
-              "icon": "minecraft:name_tag",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "command",
-                "value": "/tell",
-                "requireConfirmation": false,
-                "preset": true
-              }
-            },
-            {
-              "id": "command_help",
-              "label": "omniwheel.default.entry.command_help",
-              "description": "omniwheel.default.entry.command_help.description",
-              "icon": "minecraft:book",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "command",
-                "value": "/help",
-                "requireConfirmation": false,
-                "preset": true
-              }
-            }
-          ],
-          "radialOrder": [
-            "open_chat",
-            "share_position",
-            "share_block",
-            "share_item",
-            "need_help",
-            "thanks",
-            "whisper",
-            "command_help"
-          ]
-        },
-        {
           "id": "controls",
           "title": "omniwheel.default.wheel.controls",
           "description": "",
@@ -741,117 +852,6 @@
             "previous_slot",
             "next_slot"
           ]
-        },
-        {
-          "id": "vanilla_main",
-          "title": "omniwheel.default.wheel.main",
-          "description": "",
-          "segmentCount": 5,
-          "active": true,
-          "entries": [
-            {
-              "id": "entry_1",
-              "label": "Jade",
-              "description": "",
-              "icon": "minecraft:spyglass",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "keybind",
-                "value": "key.jade.show_overlay",
-                "requireConfirmation": false,
-                "preset": false
-              }
-            },
-            {
-              "id": "entry_2",
-              "label": "OmniWheel",
-              "description": "",
-              "icon": "create:clipboard",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "keybind",
-                "value": "key.omniwheel.open_manager",
-                "requireConfirmation": false,
-                "preset": false
-              }
-            },
-            {
-              "id": "entry_3",
-              "label": "Calculator",
-              "description": "",
-              "icon": "gtceuterminal:dismantler",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "keybind",
-                "value": "key.gtcalcboard.open_board",
-                "requireConfirmation": false,
-                "preset": false
-              }
-            },
-            {
-              "id": "entry_4",
-              "label": "Placement",
-              "description": "",
-              "icon": "minecraft:bamboo_mosaic_stairs",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "keybind",
-                "value": "key.additionalplacements.placement_toggle",
-                "requireConfirmation": false,
-                "preset": false
-              }
-            },
-            {
-              "id": "entry_5",
-              "label": "Voice Chat",
-              "description": "",
-              "icon": "particle:create:wifi",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "keybind",
-                "value": "key.voice_chat",
-                "requireConfirmation": false,
-                "preset": false
-              }
-            }
-          ],
-          "radialOrder": [
-            "entry_1",
-            "entry_2",
-            "entry_5",
-            "entry_3",
-            "entry_4"
-          ]
         }
       ]
     },
@@ -860,6 +860,97 @@
       "displayName": "Navigation",
       "rootWheelId": "main",
       "wheels": [
+        {
+          "id": "main",
+          "title": "omniwheel.default.wheel.main",
+          "description": "",
+          "segmentCount": 4,
+          "active": true,
+          "entries": [
+            {
+              "id": "entry_1_2",
+              "label": "Map",
+              "description": "",
+              "icon": "minecraft:filled_map",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "gui.xaero_open_map",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "entry_5",
+              "label": "Minimap",
+              "description": "",
+              "icon": "minecraft:filled_map",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "gui.xaero_toggle_map",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "entry_1",
+              "label": "Waypoints",
+              "description": "Open another wheel.",
+              "icon": "S",
+              "color": -7413249,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "submenu_4",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "entry_7",
+              "label": "Visual",
+              "description": "Open another wheel.",
+              "icon": "S",
+              "color": -7413249,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "submenu_3",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ],
+          "radialOrder": [
+            "entry_1_2",
+            "entry_7",
+            "entry_1",
+            "entry_5"
+          ]
+        },
         {
           "id": "submenu_4",
           "title": "Submenu",
@@ -1043,97 +1134,6 @@
           ]
         },
         {
-          "id": "main",
-          "title": "omniwheel.default.wheel.main",
-          "description": "",
-          "segmentCount": 4,
-          "active": true,
-          "entries": [
-            {
-              "id": "entry_1_2",
-              "label": "Map",
-              "description": "",
-              "icon": "minecraft:filled_map",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "keybind",
-                "value": "gui.xaero_open_map",
-                "requireConfirmation": false,
-                "preset": false
-              }
-            },
-            {
-              "id": "entry_5",
-              "label": "Minimap",
-              "description": "",
-              "icon": "minecraft:filled_map",
-              "color": -2498329,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "keybind",
-                "value": "gui.xaero_toggle_map",
-                "requireConfirmation": false,
-                "preset": false
-              }
-            },
-            {
-              "id": "entry_1",
-              "label": "Waypoints",
-              "description": "Open another wheel.",
-              "icon": "S",
-              "color": -7413249,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "open_wheel",
-                "value": "submenu_4",
-                "requireConfirmation": false,
-                "preset": false
-              }
-            },
-            {
-              "id": "entry_7",
-              "label": "Visual",
-              "description": "Open another wheel.",
-              "icon": "S",
-              "color": -7413249,
-              "guiColor": -668915663,
-              "active": true,
-              "showIcon": true,
-              "showLabel": true,
-              "showShortcut": true,
-              "shortcut": "",
-              "action": {
-                "type": "open_wheel",
-                "value": "submenu_3",
-                "requireConfirmation": false,
-                "preset": false
-              }
-            }
-          ],
-          "radialOrder": [
-            "entry_1_2",
-            "entry_7",
-            "entry_1",
-            "entry_5"
-          ]
-        },
-        {
           "id": "submenu_2",
           "title": "Submenu",
           "description": "",
@@ -1150,6 +1150,135 @@
           "active": true,
           "entries": [],
           "radialOrder": []
+        }
+      ]
+    },
+    {
+      "id": "custom_2",
+      "displayName": "Control",
+      "rootWheelId": "main",
+      "wheels": [
+        {
+          "id": "submenu_1",
+          "title": "Submenu",
+          "description": "",
+          "segmentCount": 3,
+          "active": true,
+          "entries": [
+            {
+              "id": "entry_3",
+              "label": "GregTech",
+              "description": "",
+              "icon": "gtceu:quarktech_boots",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "gtceu.key.enable_step_assist",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "entry_4",
+              "label": "SnS",
+              "description": "",
+              "icon": "sns:steel_toe_hiking_boots",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "sns.key.stepUpToggle",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "entry_5",
+              "label": "ClientTweaks",
+              "description": "",
+              "icon": "K",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.clienttweaks.disableStepAssist",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ],
+          "radialOrder": [
+            "entry_3",
+            "entry_5",
+            "entry_4"
+          ]
+        },
+        {
+          "id": "main",
+          "title": "omniwheel.default.wheel.main",
+          "description": "",
+          "segmentCount": 2,
+          "active": true,
+          "entries": [
+            {
+              "id": "entry_2",
+              "label": "Step-Assist",
+              "description": "Open another wheel.",
+              "icon": "tfccanes:refined_walking_cane",
+              "color": -7413249,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "submenu_1",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "entry_1",
+              "label": "Keybind",
+              "description": "",
+              "icon": "K",
+              "color": -2498329,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.inventory",
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ],
+          "radialOrder": [
+            "entry_2",
+            "entry_1"
+          ]
         }
       ]
     }
