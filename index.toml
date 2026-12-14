@@ -126,7 +126,7 @@ hash = "f443fa63223dd012f1d9419ff809400eb21282a22a7cae4894237c40d9373cfb"
 
 [[files]]
 file = "mods/axiom.pw.toml"
-hash = "d9aa616577e4fd6824092d7454bdecde6123d607e84156366ca92472a28f35a0"
+hash = "6be007d19e4a53b38a1fa2d3e00c8d73bec171d17999b570520843b567482d9c"
 metafile = true
 
 [[files]]
@@ -176,7 +176,7 @@ metafile = true
 
 [[files]]
 file = "mods/free-cam.pw.toml"
-hash = "0719d519c397abbee2665db941229e0488416650322f9e7d5c388db97b8cf7b1"
+hash = "f48b37e307ca9182f8707e319c24c989f3f6b19ac663b0ec938fea95b4a330a0"
 metafile = true
 
 [[files]]
@@ -202,11 +202,6 @@ metafile = true
 [[files]]
 file = "mods/lever-drugster.pw.toml"
 hash = "e8227b4d2acc772b7578cfd53a0c648a290022d03a895780146175ba47048318"
-metafile = true
-
-[[files]]
-file = "mods/living-horizons.pw.toml"
-hash = "f6736be065b20a705f607e5f044ae6dc059435505e19c81dab93535187d10899"
 metafile = true
 
 [[files]]
