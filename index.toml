@@ -110,7 +110,7 @@ hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
 file = "kubejs/assets/ad_astra/planet_renderers/earth.json"
-hash = "9918fbddea162ecbee045f194923c8b0d2e3e3c4e7eb1a25ae5b11afc396b8b8"
+hash = "8eb95bcbc154530931e15fc418c8b1fe991095671409552099ea1aa596999ede"
 
 [[files]]
 file = "kubejs/server_scripts/main_server_script_custom.js"
@@ -242,6 +242,11 @@ metafile = true
 [[files]]
 file = "mods/sinytra-connector.pw.toml"
 hash = "64cf14d53ff31c4f85919a7ccef310a6ba26474b872ddaccabb7a65e6fa29e8a"
+metafile = true
+
+[[files]]
+file = "mods/tacz-simple-real-ads.pw.toml"
+hash = "702269ab7272d0816c11d4570a3df60cc94e3f216c9c2a4f6afc869d7358333c"
 metafile = true
 
 [[files]]

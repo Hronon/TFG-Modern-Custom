@@ -1,0 +1,13 @@
+name = "TaCZ:Simple Real ADS"
+filename = "Tacz-Real-ADS-Forge-2.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7cb30f9b1b4b3154a91c03f5f81e493366ef761f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9606747
+project-id = 1793925
