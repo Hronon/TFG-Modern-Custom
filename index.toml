@@ -109,10 +109,6 @@ file = "config/xaero/world-map/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
-file = "kubejs/assets/ad_astra/planet_renderers/earth.json"
-hash = "8eb95bcbc154530931e15fc418c8b1fe991095671409552099ea1aa596999ede"
-
-[[files]]
 file = "kubejs/server_scripts/main_server_script_custom.js"
 hash = "9fea173211c92f7c27929ce89ad94e27875ae57299c9daa347f1dfaf1522c60d"
 
