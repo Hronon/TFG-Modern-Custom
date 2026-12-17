@@ -1,6 +1,6 @@
 name = "TaCZ:Simple Real ADS"
 filename = "Tacz-Real-ADS-Forge-2.1.0.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"
